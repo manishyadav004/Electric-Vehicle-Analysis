@@ -11,6 +11,8 @@ Vehicle Type Distribution:
 BEV (Battery Electric Vehicles): 117K (78%)
 PHEV (Plug-in Hybrid Electric Vehicles): 34K (22%)
 
+<img width="1329" height="741" alt="Screenshot 2025-09-05 232625" src="https://github.com/user-attachments/assets/cb24b966-38b0-4b10-a6ad-67fdf24e9a83" />
+<img width="1329" height="741" alt="Screenshot 2025-09-05 232625" src="https://github.com/user-attachments/assets/abdc73d6-0890-4e35-bde6-ccecaebb0378" />
 
 
 Interactive Visualizations
